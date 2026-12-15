@@ -13,10 +13,10 @@ Tool versions from the setup check. Node.js 24 or later is required, and v26.15.
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub |  |  |
-| 2. The terminal |  |  |
-| 3. Reading TypeScript |  |  |
-| 4. HTTP, JSON and APIs |  |  |
-| 5. SQL basics |  |  |
-| 6. Keeping secrets safe |  |  |
-| 7. Working with Claude in a Claude project |  |  |
+| 1. Git and GitHub | Yes  | Nothing |
+| 2. The terminal | Yes | Nothing |
+| 3. Reading TypeScript | Yes | Nothing |
+| 4. HTTP, JSON and APIs | Yes | Nothing |
+| 5. SQL basics | Yes | Nothing |
+| 6. Keeping secrets safe | Yes | Field guide F6, "Secrets" |
+| 7. Working with Claude in a Claude project | Yes | Nothing |
